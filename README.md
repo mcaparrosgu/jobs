@@ -1,10 +1,14 @@
 # Jobs
 
-Pipeline personal de búsqueda de empleo cualificado en remoto, construido con **n8n**, **Google Sheets** e IA. Rastrea ofertas en una docena de portales, las filtra, puntúa su encaje con el perfil de la candidata, adapta el CV y la carta a cada oferta y sigue las respuestas de las empresas.
+Pipeline personal de búsqueda de empleo cualificado en remoto, construido con **n8n**, **Google Sheets** e IA. Recoge ofertas de 13 fuentes, las filtra, puntúa su encaje con el perfil de la candidata, adapta el CV y la carta a cada oferta y sigue las respuestas de las empresas.
 
 *English: a personal job-hunting pipeline built with n8n, Google Sheets and LLMs. It scrapes remote job boards, filters and scores listings against a profile, tailors the CV and cover letter per offer, and tracks employer replies. It is a single-user tool, not a product.*
 
 > Herramienta de **una sola persona**: su autora. Los datos reales (CV, perfil, hoja de cálculo, credenciales) no se publican; ver [`data/examples/`](data/examples/).
+
+**Estado:** en uso, en mi propia búsqueda de empleo.
+
+**Quién hizo qué:** la idea y las decisiones son mías; está construido con Claude Code.
 
 ## Qué hace
 
